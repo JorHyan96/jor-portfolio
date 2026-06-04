@@ -1,0 +1,45 @@
+.bv-strip {
+  border-bottom: 1.5px solid #0e0e0e;
+  background: #e84545;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 12px 0; /* чуть увеличил вертикальный отступ */
+}
+
+.bv-strip-inner {
+  display: inline-flex;   /* было inline-block — теперь flex для точного контроля */
+  animation: marquee 18s linear infinite;
+}
+
+.bv-strip-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fff;
+  padding: 0 28px;
+  height: 24px;           /* фиксированная высота, чтобы все элементы были одинаковыми */
+  line-height: 1;         /* избегаем лишних межстрочных отступов */
+}
+
+.bv-strip-item i {
+  font-size: 15px;        /* чуть увеличил иконки для лучшего баланса */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;            /* фиксированная ширина, чтобы иконки занимали одинаковое место */
+  height: 18px;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

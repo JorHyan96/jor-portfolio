@@ -1,0 +1,149 @@
+.bv-projects {
+  border-bottom: 1.5px solid #0e0e0e;
+}
+
+.bv-section-grid {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+}
+
+.bv-projects-label-col {
+  padding: 32px 24px;
+  border-right: 1.5px solid #0e0e0e;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.bv-projects-content {
+  padding: 32px;
+}
+
+.bv-proj-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.bv-pcard {
+  border: 1.5px solid #ddd8d0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s;
+}
+
+.bv-pcard:hover {
+  border-color: #0e0e0e;
+}
+
+.bv-pcard-top {
+  height: 100px;
+  background: #f0ede8;
+  border-bottom: 1.5px solid #e8e4de;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bv-pcard-top i {
+  font-size: 28px;
+  color: #ccc;
+}
+
+.bv-pcard-top-num {
+  font-size: 9px;
+  color: #ccc;
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: 0.1em;
+}
+
+.bv-pcard-body {
+  padding: 14px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.bv-ph {
+  height: 8px;
+  background: #f0ede8;
+  border-radius: 2px;
+}
+
+.bv-ph.s {
+  width: 55%;
+}
+
+.bv-ph-row {
+  display: flex;
+  gap: 6px;
+}
+
+.bv-ph-pill {
+  height: 20px;
+  width: 44px;
+  background: #f5f2ee;
+  border-radius: 999px;
+}
+
+.bv-pcard-foot {
+  padding: 10px 14px;
+  border-top: 1.5px solid #f0ede8;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bv-soon {
+  font-size: 10px;
+  color: #ccc;
+  font-family: 'JetBrains Mono', monospace;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.bv-soon-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #ddd;
+}
+
+.bv-gh-hint {
+  margin-top: 16px;
+  font-size: 10px;
+  font-family: monospace;
+  color: #aaa;
+  text-align: center;
+}/* Модальное окно проекта */
+.bv-project-modal {
+  text-align: center;
+  padding: 40px 32px;
+}
+
+.bv-project-modal-icon {
+  font-size: 48px;
+  color: #e84545;
+  margin-bottom: 16px;
+}
+
+.bv-project-modal-icon i {
+  stroke-width: 1.5;
+}
+
+.bv-modal-status {
+  margin-top: 16px;
+  font-size: 12px;
+  color: #888;
+  font-family: 'JetBrains Mono', monospace;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}

@@ -1,0 +1,63 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background: #f5f2ee;
+  color: #0e0e0e;
+}
+
+@keyframes bvpulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+.bv-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+@media (max-width: 760px) {
+  .bv-container {
+    padding: 0 16px;
+  }
+  .bv-hero-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .bv-hero-left {
+    border-right: 0 !important;
+  }
+  .bv-section-grid {
+    grid-template-columns: 70px 1fr !important;
+  }
+  .bv-proj-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px;
+  }
+  .bv-contact-content {
+    grid-template-columns: 1fr !important;
+  }
+  .bv-section-tag {
+    writing-mode: horizontal-tb !important;
+    transform: none !important;
+    font-size: 9px;
+  }
+  .bv-section-num {
+    font-size: 30px !important;
+  }
+}

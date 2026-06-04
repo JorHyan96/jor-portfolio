@@ -1,0 +1,87 @@
+.bv-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #f5f2ee;
+  border-bottom: 1.5px solid #0e0e0e;
+  z-index: 100;
+  transition: transform 0.3s ease;
+}
+
+.bv-nav-hidden {
+  transform: translateY(-100%);
+}
+
+.bv-nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+
+.bv-logo {
+  font-size: 16px;           /* было 13px */
+  font-weight: 800;          /* было 700 */
+  letter-spacing: -0.3px;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.bv-logo-bracket {
+  color: #e84545;
+}
+
+.bv-nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.bv-nav-links a {
+  font-size: 14px;           /* было 12px */
+  color: #888;
+  text-decoration: none;
+  font-weight: 400;
+  transition: color 0.2s;
+}
+
+.bv-nav-links a:hover {
+  color: #0e0e0e;
+}
+
+.bv-nav-right {
+  display: flex;
+  gap: 8px;
+}
+
+.bv-soc {
+  width: 30px;
+  height: 30px;
+  border: 1.5px solid #0e0e0e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #0e0e0e;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.bv-soc:hover {
+  background: #0e0e0e;
+  color: #f5f2ee;
+}
+
+/* Мобильная адаптация (чтобы ссылки не разъезжались) */
+@media (max-width: 600px) {
+  .bv-nav-links {
+    gap: 16px;
+  }
+  .bv-nav-links a {
+    font-size: 12px;
+  }
+  .bv-logo {
+    font-size: 14px;
+  }
+}

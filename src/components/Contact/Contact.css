@@ -1,0 +1,125 @@
+.bv-contact {
+  border-bottom: 1.5px solid #0e0e0e;
+}
+
+.bv-section-grid {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+}
+
+.bv-contact-label-col {
+  padding: 32px 24px;
+  border-right: 1.5px solid #0e0e0e;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.bv-contact-content {
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 32px;
+}
+
+.bv-contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.bv-citem {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.bv-clbl {
+  font-size: 10px;
+  color: #bbb;
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.bv-cval {
+  font-size: 13px;
+  color: #0e0e0e;
+  font-weight: 500;
+}
+
+.bv-cstatus {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #2d9c4e;
+}
+
+.bv-cstatus-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4ade80;
+  animation: bvpulse 1.5s infinite;
+}
+
+.bv-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bv-form input,
+.bv-form textarea {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 13px;
+  padding: 11px 14px;
+  background: #fff;
+  border: 1.5px solid #ddd8d0;
+  color: #0e0e0e;
+  width: 100%;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.bv-form input:focus,
+.bv-form textarea:focus {
+  outline: none;
+  border-color: #0e0e0e;
+  background: #fffdfa;
+}
+
+.bv-form input::placeholder,
+.bv-form textarea::placeholder {
+  color: #ccc;
+}
+
+.bv-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.bv-btn-fill {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 11px 22px;
+  background: #e84545;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  align-self: flex-start;
+  transition: all 0.2s;
+}
+
+.bv-btn-fill:hover {
+  background: #c73333;
+  transform: translateY(-1px);
+}
